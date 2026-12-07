@@ -203,7 +203,7 @@ def long_structure(base, param_varids):
     for lid,pdt in [("sensors_id","xsd:string"),("datetime","xsd:dateTime"),("units","xsd:string"),("lat","xsd:decimal"),("lon","xsd:decimal")]:
         comps.append({"@type":["cdi:AttributeComponent"],"@id":S+"/comp/"+lid,"cdif:qualifies":[{"@id":S+"/comp/value"}],"cdif:isDefinedBy_Variable":_rv(S,lid,pdt)})
     return {"@type":["cdi:LongDataStructure"],"@id":S,"cdi:has_DataStructureComponent":comps,
-        "cdif:has_PrimaryKey":{"@type":["cdif:Key"],"@id":S+"/pk","cdif:isComposedOf":[
+        "cdif:has_PrimaryKey":{"@type":["cdif:PrimaryKey"],"@id":S+"/pk","cdif:isComposedOf":[
           {"@type":["cdi:ComponentPosition"],"cdi:indexes":{"@id":S+"/comp/"+c},"cdi:value":i+1} for i,c in enumerate(["location_id","parameter","sensors_id","datetime"])]}}
 
 CONFIGS=[]

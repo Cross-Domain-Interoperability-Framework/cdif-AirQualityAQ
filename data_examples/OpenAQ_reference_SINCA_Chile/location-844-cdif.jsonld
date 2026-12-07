@@ -282,7 +282,7 @@
         ],
         "cdif:has_PrimaryKey": {
           "@type": [
-            "cdif:Key"
+            "cdif:PrimaryKey"
           ],
           "@id": "aq:openaq-loc-844/struct/pk",
           "cdif:isComposedOf": [
